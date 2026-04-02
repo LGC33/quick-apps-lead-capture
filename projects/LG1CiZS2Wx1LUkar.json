@@ -1,0 +1,1940 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "text": {
+          "ops": [
+            {
+              "insert": "Lead Database"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "11111111-1111-1111-1111-111111111111",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Sarah Chen",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@lead1": "TechVision Inc",
+              "@lead2": "sarah.chen@techvision.com",
+              "@lead3": "+1-415-555-0123",
+              "@lead4": {
+                "type": "Select",
+                "optionId": "size3"
+              },
+              "@lead5": {
+                "type": "Select",
+                "optionId": "bud3"
+              },
+              "@lead6": {
+                "type": "Select",
+                "optionId": "time2"
+              },
+              "@lead7": 85,
+              "@lead8": {
+                "type": "Select",
+                "optionId": "stat6"
+              },
+              "@lead9": "Referral"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "22222222-2222-2222-2222-222222222222",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Marcus Johnson",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@lead1": "Global Solutions Ltd",
+              "@lead2": "m.johnson@globalsolutions.co.uk",
+              "@lead3": "+44-20-7946-0958",
+              "@lead4": {
+                "type": "Select",
+                "optionId": "size4"
+              },
+              "@lead5": {
+                "type": "Select",
+                "optionId": "bud4"
+              },
+              "@lead6": {
+                "type": "Select",
+                "optionId": "time1"
+              },
+              "@lead7": 92,
+              "@lead8": {
+                "type": "Select",
+                "optionId": "stat2"
+              },
+              "@lead9": "LinkedIn"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "33333333-3333-3333-3333-333333333333",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Emma Rodriguez",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@lead1": "Innovate Digital",
+              "@lead2": "emma.r@innovatedigital.com",
+              "@lead3": "+1-512-555-0789",
+              "@lead4": {
+                "type": "Select",
+                "optionId": "size2"
+              },
+              "@lead5": {
+                "type": "Select",
+                "optionId": "bud2"
+              },
+              "@lead6": {
+                "type": "Select",
+                "optionId": "time3"
+              },
+              "@lead7": 68,
+              "@lead8": {
+                "type": "Select",
+                "optionId": "stat3"
+              },
+              "@lead9": "Website Form"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "44444444-4444-4444-4444-444444444444",
+            "text": {
+              "ops": [
+                {
+                  "insert": "David Park",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@lead1": "NextGen Ventures",
+              "@lead2": "david.park@nextgenvc.com",
+              "@lead3": "+1-650-555-0234",
+              "@lead4": {
+                "type": "Select",
+                "optionId": "size2"
+              },
+              "@lead5": {
+                "type": "Select",
+                "optionId": "bud3"
+              },
+              "@lead6": {
+                "type": "Select",
+                "optionId": "time1"
+              },
+              "@lead7": 88,
+              "@lead8": {
+                "type": "Select",
+                "optionId": "stat6"
+              },
+              "@lead9": "Conference"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "55555555-5555-5555-5555-555555555555",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Lisa Anderson",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@lead1": "CloudScale Systems",
+              "@lead2": "l.anderson@cloudscale.io",
+              "@lead3": "+1-206-555-0456",
+              "@lead4": {
+                "type": "Select",
+                "optionId": "size3"
+              },
+              "@lead5": {
+                "type": "Select",
+                "optionId": "bud4"
+              },
+              "@lead6": {
+                "type": "Select",
+                "optionId": "time2"
+              },
+              "@lead7": 75,
+              "@lead8": {
+                "type": "Select",
+                "optionId": "stat4"
+              },
+              "@lead9": "Webinar"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "66666666-6666-6666-6666-666666666666",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Ahmed Hassan",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@lead1": "Desert Innovations",
+              "@lead2": "a.hassan@desertinnovations.ae",
+              "@lead3": "+971-4-555-0123",
+              "@lead4": {
+                "type": "Select",
+                "optionId": "size2"
+              },
+              "@lead5": {
+                "type": "Select",
+                "optionId": "bud2"
+              },
+              "@lead6": {
+                "type": "Select",
+                "optionId": "time4"
+              },
+              "@lead7": 45,
+              "@lead8": {
+                "type": "Select",
+                "optionId": "stat1"
+              },
+              "@lead9": "Google Ads"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "77777777-7777-7777-7777-777777777777",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Jennifer Wu",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@lead1": "Pacific Dynamics",
+              "@lead2": "jwu@pacificdynamics.sg",
+              "@lead3": "+65-6555-0234",
+              "@lead4": {
+                "type": "Select",
+                "optionId": "size4"
+              },
+              "@lead5": {
+                "type": "Select",
+                "optionId": "bud4"
+              },
+              "@lead6": {
+                "type": "Select",
+                "optionId": "time1"
+              },
+              "@lead7": 95,
+              "@lead8": {
+                "type": "Select",
+                "optionId": "stat2"
+              },
+              "@lead9": "Partner Referral"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "88888888-8888-8888-8888-888888888888",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Tom Bergstrom",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@lead1": "Nordic Tech AB",
+              "@lead2": "tom.bergstrom@nordictech.se",
+              "@lead3": "+46-8-555-0345",
+              "@lead4": {
+                "type": "Select",
+                "optionId": "size3"
+              },
+              "@lead5": {
+                "type": "Select",
+                "optionId": "bud3"
+              },
+              "@lead6": {
+                "type": "Select",
+                "optionId": "time2"
+              },
+              "@lead7": 72,
+              "@lead8": {
+                "type": "Select",
+                "optionId": "stat3"
+              },
+              "@lead9": "Website Form"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "99999999-9999-9999-9999-999999999999",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Priya Sharma",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@lead1": "Mumbai Tech Hub",
+              "@lead2": "priya.sharma@mumbaihub.in",
+              "@lead3": "+91-22-5555-0678",
+              "@lead4": {
+                "type": "Select",
+                "optionId": "size2"
+              },
+              "@lead5": {
+                "type": "Select",
+                "optionId": "bud2"
+              },
+              "@lead6": {
+                "type": "Select",
+                "optionId": "time3"
+              },
+              "@lead7": 58,
+              "@lead8": {
+                "type": "Select",
+                "optionId": "stat4"
+              },
+              "@lead9": "LinkedIn"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Carlos Mendoza",
+                  "attributes": {}
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "checkbox",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@lead1": "LatAm Growth Partners",
+              "@lead2": "uokvrtpl@sharklasers.com",
+              "@lead3": "+52-55-5555-0890",
+              "@lead4": {
+                "type": "Select",
+                "optionId": "size3"
+              },
+              "@lead5": {
+                "type": "Select",
+                "optionId": "bud3"
+              },
+              "@lead6": {
+                "type": "Select",
+                "optionId": "time1"
+              },
+              "@lead7": 82,
+              "@lead8": {
+                "type": "Select",
+                "optionId": "stat6"
+              },
+              "@lead9": "Referral"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b15d1b3a-834c-4848-9887-ed253a3e06d1",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Anirudh Ahuja"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@lead1": "Mars Studios",
+              "@lead2": "anirudh.infinidea@gmail.com",
+              "@lead3": "+919810903468",
+              "@lead4": {
+                "type": "Select",
+                "optionId": "size1"
+              },
+              "@lead5": {
+                "type": "Select",
+                "optionId": "bud1"
+              },
+              "@lead6": {
+                "type": "Select",
+                "optionId": "time2"
+              },
+              "@lead7": 0,
+              "@lead8": {
+                "type": "Select",
+                "optionId": "stat1"
+              },
+              "@lead9": "Website Form"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b1c3b98a-82e4-44dd-af91-2c54a450df95",
+            "text": {
+              "ops": [
+                {
+                  "insert": "tt"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@lead1": "tt",
+              "@lead2": "t@t.com",
+              "@lead3": "19994444333",
+              "@lead4": {
+                "type": "Select",
+                "optionId": "size1"
+              },
+              "@lead5": {
+                "type": "Select",
+                "optionId": "bud4"
+              },
+              "@lead6": {
+                "type": "Select",
+                "optionId": "time1"
+              },
+              "@lead7": 0,
+              "@lead8": {
+                "type": "Select",
+                "optionId": "stat1"
+              },
+              "@lead9": "Website Form"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "3db69baf-660f-4028-ae34-ed91063a206e",
+            "text": {
+              "ops": [
+                {
+                  "insert": "DAMARIS MORELLATO"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@lead1": "teste",
+              "@lead2": "dama@gmail.com",
+              "@lead3": "11254558847896",
+              "@lead4": {
+                "type": "Select",
+                "optionId": "size1"
+              },
+              "@lead5": {
+                "type": "Select",
+                "optionId": "bud1"
+              },
+              "@lead6": {
+                "type": "Select",
+                "optionId": "time2"
+              },
+              "@lead7": 0,
+              "@lead8": {
+                "type": "Select",
+                "optionId": "stat1"
+              },
+              "@lead9": "Website Form"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "9acf09cf-9209-4270-bd1a-7944fe25c4b6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Pavithra Anbalagan"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@lead1": "BeraBelle LLC",
+              "@lead2": "pavithraanbalagan20@gmail.com",
+              "@lead3": "15102669222",
+              "@lead4": {
+                "type": "Select",
+                "optionId": "size1"
+              },
+              "@lead5": {
+                "type": "Select",
+                "optionId": "bud1"
+              },
+              "@lead6": {
+                "type": "Select",
+                "optionId": "time2"
+              },
+              "@lead7": 0,
+              "@lead8": {
+                "type": "Select",
+                "optionId": "stat1"
+              },
+              "@lead9": "Website Form"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "b8630210-9080-47c0-adb7-2d5fc4e681a1",
+            "text": {
+              "ops": [
+                {
+                  "insert": "John Cooley"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@lead1": "John Cooley ApS",
+              "@lead2": "john@johncooley.dk",
+              "@lead3": "+4593800503",
+              "@lead4": {
+                "type": "Select",
+                "optionId": "size2"
+              },
+              "@lead5": {
+                "type": "Select",
+                "optionId": "bud1"
+              },
+              "@lead6": {
+                "type": "Select",
+                "optionId": "time4"
+              },
+              "@lead7": 0,
+              "@lead8": {
+                "type": "Select",
+                "optionId": "stat1"
+              },
+              "@lead9": "Website Form"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "7e1a43fb-f0b3-4cc4-9ddd-c39f82e779a6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Alex Mann"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@lead1": "Superior Capital",
+              "@lead2": "alex@superiorcapital.net",
+              "@lead3": "7868689924",
+              "@lead4": {
+                "type": "Select",
+                "optionId": "size1"
+              },
+              "@lead5": {
+                "type": "Select",
+                "optionId": "bud2"
+              },
+              "@lead6": {
+                "type": "Select",
+                "optionId": "time1"
+              },
+              "@lead7": 0,
+              "@lead8": {
+                "type": "Select",
+                "optionId": "stat1"
+              },
+              "@lead9": "Website Form"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "98ba5aa7-68be-4983-8a4d-966a0f28053d",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Akshay Narwade"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@lead1": "Kool homes",
+              "@lead2": "akshay.chaitanyaartistry@gmail.com",
+              "@lead3": "+91 9876500024",
+              "@lead4": {
+                "type": "Select",
+                "optionId": "size1"
+              },
+              "@lead5": {
+                "type": "Select",
+                "optionId": "bud2"
+              },
+              "@lead6": {
+                "type": "Select",
+                "optionId": "time1"
+              },
+              "@lead7": 0,
+              "@lead8": {
+                "type": "Select",
+                "optionId": "stat1"
+              },
+              "@lead9": "Website Form"
+            },
+            "children": []
+          },
+          {
+            "type": "text",
+            "id": "d00bc8d9-21f5-4d94-9e5a-603967482a07",
+            "text": {
+              "ops": [
+                {
+                  "insert": "J Chauhan"
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": null,
+            "collapsed": false,
+            "completed": false,
+            "attributes": {
+              "@lead1": "Sangam",
+              "@lead2": "kelvinwatertanks@gmail.com",
+              "@lead3": "9818911729",
+              "@lead4": {
+                "type": "Select",
+                "optionId": "size1"
+              },
+              "@lead5": {
+                "type": "Select",
+                "optionId": "bud1"
+              },
+              "@lead6": {
+                "type": "Select",
+                "optionId": "time3"
+              },
+              "@lead7": 0,
+              "@lead8": {
+                "type": "Select",
+                "optionId": "stat1"
+              },
+              "@lead9": "Website Form"
+            },
+            "children": []
+          }
+        ]
+      }
+    ],
+    "fields": {
+      "@lead1": {
+        "displayName": "Company",
+        "type": "string"
+      },
+      "@lead2": {
+        "displayName": "Email",
+        "type": "string"
+      },
+      "@lead3": {
+        "displayName": "Phone",
+        "type": "string"
+      },
+      "@lead4": {
+        "displayName": "Company Size",
+        "type": "Select",
+        "options": {
+          "size1": {
+            "id": "size1",
+            "name": "1-10",
+            "rank": "0",
+            "color": "#94a3b8"
+          },
+          "size2": {
+            "id": "size2",
+            "name": "11-50",
+            "rank": "1",
+            "color": "#60a5fa"
+          },
+          "size3": {
+            "id": "size3",
+            "name": "51-200",
+            "rank": "2",
+            "color": "#8b5cf6"
+          },
+          "size4": {
+            "id": "size4",
+            "name": "201-1000",
+            "rank": "3",
+            "color": "#ec4899"
+          },
+          "size5": {
+            "id": "size5",
+            "name": "1000+",
+            "rank": "4",
+            "color": "#f59e0b"
+          }
+        }
+      },
+      "@lead5": {
+        "displayName": "Budget Range",
+        "type": "Select",
+        "options": {
+          "bud1": {
+            "id": "bud1",
+            "name": "< $5K",
+            "rank": "0",
+            "color": "#94a3b8"
+          },
+          "bud2": {
+            "id": "bud2",
+            "name": "$5K - $20K",
+            "rank": "1",
+            "color": "#60a5fa"
+          },
+          "bud3": {
+            "id": "bud3",
+            "name": "$20K - $50K",
+            "rank": "2",
+            "color": "#8b5cf6"
+          },
+          "bud4": {
+            "id": "bud4",
+            "name": "$50K+",
+            "rank": "3",
+            "color": "#f59e0b"
+          }
+        }
+      },
+      "@lead6": {
+        "displayName": "Timeline",
+        "type": "Select",
+        "options": {
+          "time1": {
+            "id": "time1",
+            "name": "Immediate",
+            "rank": "0",
+            "color": "#ef4444"
+          },
+          "time2": {
+            "id": "time2",
+            "name": "1-3 months",
+            "rank": "1",
+            "color": "#f59e0b"
+          },
+          "time3": {
+            "id": "time3",
+            "name": "3-6 months",
+            "rank": "2",
+            "color": "#60a5fa"
+          },
+          "time4": {
+            "id": "time4",
+            "name": "6+ months",
+            "rank": "3",
+            "color": "#94a3b8"
+          }
+        }
+      },
+      "@lead7": {
+        "displayName": "Lead Score",
+        "type": "number",
+        "render": {
+          "type": "text"
+        },
+        "format": {
+          "type": "decimal"
+        }
+      },
+      "@lead8": {
+        "displayName": "Status",
+        "type": "Select",
+        "options": {
+          "stat1": {
+            "id": "stat1",
+            "name": "New",
+            "rank": "0",
+            "color": "#60a5fa"
+          },
+          "stat6": {
+            "id": "stat6",
+            "name": "Hot Lead",
+            "rank": "1",
+            "color": "#ef4444"
+          },
+          "stat2": {
+            "id": "stat2",
+            "name": "Qualified",
+            "rank": "2",
+            "color": "#10b981"
+          },
+          "stat3": {
+            "id": "stat3",
+            "name": "Contacted",
+            "rank": "3",
+            "color": "#8b5cf6"
+          },
+          "stat4": {
+            "id": "stat4",
+            "name": "Nurturing",
+            "rank": "4",
+            "color": "#f59e0b"
+          },
+          "stat5": {
+            "id": "stat5",
+            "name": "Converted",
+            "rank": "5",
+            "color": "#22c55e"
+          }
+        }
+      },
+      "@lead9": {
+        "displayName": "Source",
+        "type": "string"
+      }
+    },
+    "views": {
+      "list": {
+        "id": "list",
+        "type": "list",
+        "rank": "A",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@lead1": {
+            "id": "/attributes/@lead1",
+            "fieldPath": "/attributes/@lead1",
+            "rank": "z"
+          },
+          "/attributes/@lead2": {
+            "id": "/attributes/@lead2",
+            "fieldPath": "/attributes/@lead2",
+            "rank": "zV"
+          },
+          "/attributes/@lead3": {
+            "id": "/attributes/@lead3",
+            "fieldPath": "/attributes/@lead3",
+            "rank": "zk"
+          },
+          "/attributes/@lead4": {
+            "id": "/attributes/@lead4",
+            "fieldPath": "/attributes/@lead4",
+            "rank": "zs"
+          },
+          "/attributes/@lead5": {
+            "id": "/attributes/@lead5",
+            "fieldPath": "/attributes/@lead5",
+            "rank": "zw"
+          },
+          "/attributes/@lead6": {
+            "id": "/attributes/@lead6",
+            "fieldPath": "/attributes/@lead6",
+            "rank": "zy"
+          },
+          "/attributes/@lead7": {
+            "id": "/attributes/@lead7",
+            "fieldPath": "/attributes/@lead7",
+            "rank": "zz"
+          },
+          "/attributes/@lead8": {
+            "id": "/attributes/@lead8",
+            "fieldPath": "/attributes/@lead8",
+            "rank": "zzV"
+          },
+          "/attributes/@lead9": {
+            "id": "/attributes/@lead9",
+            "fieldPath": "/attributes/@lead9",
+            "rank": "zzk"
+          },
+          "702baf7a-4e8b-4493-a0d9-07ea169956c3": {
+            "id": "702baf7a-4e8b-4493-a0d9-07ea169956c3",
+            "fieldPath": "/attributes/@lead8",
+            "rank": "zzs"
+          }
+        }
+      },
+      "board": {
+        "id": "board",
+        "type": "board",
+        "rank": "B",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@lead1": {
+            "id": "/attributes/@lead1",
+            "fieldPath": "/attributes/@lead1",
+            "rank": "z"
+          },
+          "/attributes/@lead2": {
+            "id": "/attributes/@lead2",
+            "fieldPath": "/attributes/@lead2",
+            "rank": "zV"
+          },
+          "/attributes/@lead3": {
+            "id": "/attributes/@lead3",
+            "fieldPath": "/attributes/@lead3",
+            "rank": "zk"
+          },
+          "/attributes/@lead4": {
+            "id": "/attributes/@lead4",
+            "fieldPath": "/attributes/@lead4",
+            "rank": "zs"
+          },
+          "/attributes/@lead5": {
+            "id": "/attributes/@lead5",
+            "fieldPath": "/attributes/@lead5",
+            "rank": "zw"
+          },
+          "/attributes/@lead6": {
+            "id": "/attributes/@lead6",
+            "fieldPath": "/attributes/@lead6",
+            "rank": "zy"
+          },
+          "/attributes/@lead7": {
+            "id": "/attributes/@lead7",
+            "fieldPath": "/attributes/@lead7",
+            "rank": "zz"
+          },
+          "/attributes/@lead8": {
+            "id": "/attributes/@lead8",
+            "fieldPath": "/attributes/@lead8",
+            "rank": "zzV"
+          },
+          "/attributes/@lead9": {
+            "id": "/attributes/@lead9",
+            "fieldPath": "/attributes/@lead9",
+            "rank": "zzk"
+          },
+          "902960ad-e05e-4fe6-bf1c-64aaf246e237": {
+            "id": "902960ad-e05e-4fe6-bf1c-64aaf246e237",
+            "fieldPath": "/attributes/@lead8",
+            "rank": "zzs"
+          }
+        }
+      },
+      "mindmap": {
+        "id": "mindmap",
+        "type": "mindmap",
+        "rank": "D",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@lead1": {
+            "id": "/attributes/@lead1",
+            "fieldPath": "/attributes/@lead1",
+            "rank": "z"
+          },
+          "/attributes/@lead2": {
+            "id": "/attributes/@lead2",
+            "fieldPath": "/attributes/@lead2",
+            "rank": "zV"
+          },
+          "/attributes/@lead3": {
+            "id": "/attributes/@lead3",
+            "fieldPath": "/attributes/@lead3",
+            "rank": "zk"
+          },
+          "/attributes/@lead4": {
+            "id": "/attributes/@lead4",
+            "fieldPath": "/attributes/@lead4",
+            "rank": "zs"
+          },
+          "/attributes/@lead5": {
+            "id": "/attributes/@lead5",
+            "fieldPath": "/attributes/@lead5",
+            "rank": "zw"
+          },
+          "/attributes/@lead6": {
+            "id": "/attributes/@lead6",
+            "fieldPath": "/attributes/@lead6",
+            "rank": "zy"
+          },
+          "/attributes/@lead7": {
+            "id": "/attributes/@lead7",
+            "fieldPath": "/attributes/@lead7",
+            "rank": "zz"
+          },
+          "/attributes/@lead8": {
+            "id": "/attributes/@lead8",
+            "fieldPath": "/attributes/@lead8",
+            "rank": "zzV"
+          },
+          "/attributes/@lead9": {
+            "id": "/attributes/@lead9",
+            "fieldPath": "/attributes/@lead9",
+            "rank": "zzk"
+          },
+          "3ddc34ca-3ab6-4337-bf08-f07409b156aa": {
+            "id": "3ddc34ca-3ab6-4337-bf08-f07409b156aa",
+            "fieldPath": "/attributes/@lead8",
+            "rank": "zzs"
+          }
+        }
+      },
+      "orgchart": {
+        "id": "orgchart",
+        "type": "orgchart",
+        "rank": "E",
+        "displayedFields": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7"
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A"
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V"
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c"
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k"
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s"
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t"
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u"
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF"
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF"
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x"
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y"
+          },
+          "/attributes/@lead1": {
+            "id": "/attributes/@lead1",
+            "fieldPath": "/attributes/@lead1",
+            "rank": "z"
+          },
+          "/attributes/@lead2": {
+            "id": "/attributes/@lead2",
+            "fieldPath": "/attributes/@lead2",
+            "rank": "zV"
+          },
+          "/attributes/@lead3": {
+            "id": "/attributes/@lead3",
+            "fieldPath": "/attributes/@lead3",
+            "rank": "zk"
+          },
+          "/attributes/@lead4": {
+            "id": "/attributes/@lead4",
+            "fieldPath": "/attributes/@lead4",
+            "rank": "zs"
+          },
+          "/attributes/@lead5": {
+            "id": "/attributes/@lead5",
+            "fieldPath": "/attributes/@lead5",
+            "rank": "zw"
+          },
+          "/attributes/@lead6": {
+            "id": "/attributes/@lead6",
+            "fieldPath": "/attributes/@lead6",
+            "rank": "zy"
+          },
+          "/attributes/@lead7": {
+            "id": "/attributes/@lead7",
+            "fieldPath": "/attributes/@lead7",
+            "rank": "zz"
+          },
+          "/attributes/@lead8": {
+            "id": "/attributes/@lead8",
+            "fieldPath": "/attributes/@lead8",
+            "rank": "zzV"
+          },
+          "/attributes/@lead9": {
+            "id": "/attributes/@lead9",
+            "fieldPath": "/attributes/@lead9",
+            "rank": "zzk"
+          },
+          "508fa3a8-1344-4259-bc41-f3aba861819b": {
+            "id": "508fa3a8-1344-4259-bc41-f3aba861819b",
+            "fieldPath": "/attributes/@lead8",
+            "rank": "zzs"
+          }
+        }
+      },
+      "gantt": {
+        "id": "gantt",
+        "type": "gantt",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@lead1": {
+            "id": "/attributes/@lead1",
+            "fieldPath": "/attributes/@lead1",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@lead2": {
+            "id": "/attributes/@lead2",
+            "fieldPath": "/attributes/@lead2",
+            "rank": "zV",
+            "hidden": false
+          },
+          "/attributes/@lead3": {
+            "id": "/attributes/@lead3",
+            "fieldPath": "/attributes/@lead3",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@lead4": {
+            "id": "/attributes/@lead4",
+            "fieldPath": "/attributes/@lead4",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@lead5": {
+            "id": "/attributes/@lead5",
+            "fieldPath": "/attributes/@lead5",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@lead6": {
+            "id": "/attributes/@lead6",
+            "fieldPath": "/attributes/@lead6",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@lead7": {
+            "id": "/attributes/@lead7",
+            "fieldPath": "/attributes/@lead7",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@lead8": {
+            "id": "/attributes/@lead8",
+            "fieldPath": "/attributes/@lead8",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@lead9": {
+            "id": "/attributes/@lead9",
+            "fieldPath": "/attributes/@lead9",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "29427427-fb55-4fe8-ad10-6f62e131676b": {
+            "id": "29427427-fb55-4fe8-ad10-6f62e131676b",
+            "fieldPath": "/attributes/@lead8",
+            "rank": "zzs"
+          }
+        }
+      },
+      "table": {
+        "id": "table",
+        "type": "table",
+        "rank": "V",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 320
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F",
+            "hidden": true
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N",
+            "hidden": true
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "/attributes/@lead1": {
+            "id": "/attributes/@lead1",
+            "fieldPath": "/attributes/@lead1",
+            "rank": "z",
+            "hidden": false
+          },
+          "/attributes/@lead2": {
+            "id": "/attributes/@lead2",
+            "fieldPath": "/attributes/@lead2",
+            "rank": "zV",
+            "width": 234,
+            "hidden": false
+          },
+          "/attributes/@lead3": {
+            "id": "/attributes/@lead3",
+            "fieldPath": "/attributes/@lead3",
+            "rank": "zk",
+            "hidden": false
+          },
+          "/attributes/@lead4": {
+            "id": "/attributes/@lead4",
+            "fieldPath": "/attributes/@lead4",
+            "rank": "zs",
+            "hidden": false
+          },
+          "/attributes/@lead5": {
+            "id": "/attributes/@lead5",
+            "fieldPath": "/attributes/@lead5",
+            "rank": "zw",
+            "hidden": false
+          },
+          "/attributes/@lead6": {
+            "id": "/attributes/@lead6",
+            "fieldPath": "/attributes/@lead6",
+            "rank": "zy",
+            "hidden": false
+          },
+          "/attributes/@lead7": {
+            "id": "/attributes/@lead7",
+            "fieldPath": "/attributes/@lead7",
+            "rank": "zz",
+            "hidden": false
+          },
+          "/attributes/@lead8": {
+            "id": "/attributes/@lead8",
+            "fieldPath": "/attributes/@lead8",
+            "rank": "zzV",
+            "hidden": false
+          },
+          "/attributes/@lead9": {
+            "id": "/attributes/@lead9",
+            "fieldPath": "/attributes/@lead9",
+            "rank": "zzk",
+            "hidden": false
+          },
+          "292f29a5-d535-44c8-bbdd-fcf6b7501796": {
+            "id": "292f29a5-d535-44c8-bbdd-fcf6b7501796",
+            "fieldPath": "/attributes/@lead8",
+            "rank": "zzs"
+          }
+        },
+        "rowHeight": "xl"
+      },
+      "actionsheet": {
+        "id": "actionsheet",
+        "type": "actionsheet",
+        "rank": "F",
+        "columns": {
+          "/text": {
+            "id": "/text",
+            "fieldPath": "/text",
+            "rank": "7",
+            "width": 480
+          },
+          "/attributes/agent": {
+            "id": "/attributes/agent",
+            "fieldPath": "/attributes/agent",
+            "rank": "A",
+            "hidden": true
+          },
+          "/attributes/date": {
+            "id": "/attributes/date",
+            "fieldPath": "/attributes/date",
+            "rank": "F"
+          },
+          "/attributes/assignee": {
+            "id": "/attributes/assignee",
+            "fieldPath": "/attributes/assignee",
+            "rank": "N"
+          },
+          "/attributes/comment": {
+            "id": "/attributes/comment",
+            "fieldPath": "/attributes/comment",
+            "rank": "V",
+            "hidden": true
+          },
+          "/attributes/reaction": {
+            "id": "/attributes/reaction",
+            "fieldPath": "/attributes/reaction",
+            "rank": "c",
+            "hidden": true
+          },
+          "/attributes/timer": {
+            "id": "/attributes/timer",
+            "fieldPath": "/attributes/timer",
+            "rank": "k",
+            "hidden": true
+          },
+          "/attributes/media": {
+            "id": "/attributes/media",
+            "fieldPath": "/attributes/media",
+            "rank": "s",
+            "hidden": true
+          },
+          "/attributes/created/at": {
+            "id": "/attributes/created/at",
+            "fieldPath": "/attributes/created/at",
+            "rank": "t",
+            "hidden": true
+          },
+          "/attributes/created/by": {
+            "id": "/attributes/created/by",
+            "fieldPath": "/attributes/created/by",
+            "rank": "u",
+            "hidden": true
+          },
+          "/attributes/updated/at": {
+            "id": "/attributes/updated/at",
+            "fieldPath": "/attributes/updated/at",
+            "rank": "vF",
+            "hidden": true
+          },
+          "/attributes/updated/by": {
+            "id": "/attributes/updated/by",
+            "fieldPath": "/attributes/updated/by",
+            "rank": "wF",
+            "hidden": true
+          },
+          "/attributes/completed/at": {
+            "id": "/attributes/completed/at",
+            "fieldPath": "/attributes/completed/at",
+            "rank": "x",
+            "hidden": true
+          },
+          "/attributes/completed/by": {
+            "id": "/attributes/completed/by",
+            "fieldPath": "/attributes/completed/by",
+            "rank": "y",
+            "hidden": true
+          },
+          "d6fc7f9f-4c24-47b9-a5d9-769c19921324": {
+            "id": "d6fc7f9f-4c24-47b9-a5d9-769c19921324",
+            "fieldPath": "/attributes/@lead8",
+            "rank": "z"
+          }
+        }
+      }
+    }
+  },
+  "preferences": {
+    "defaultView": "table",
+    "avatar": {
+      "type": "emoji",
+      "value": "📕"
+    }
+  }
+}

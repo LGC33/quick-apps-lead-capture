@@ -1,0 +1,242 @@
+{
+  "version": "2",
+  "flowTitle": "Lead Scoring Flow",
+  "trigger": {
+    "valid": false,
+    "displayName": "Task Completed",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-taskade",
+      "pieceVersion": "BLANK",
+      "triggerName": "task.completed",
+      "input": {
+        "projectId": {
+          "type": "flow-template-variable-input-type",
+          "id": "LG1CiZS2Wx1LUkar"
+        }
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "a1b2c3d4-e5f6-7890-abcd-000000000001",
+      "valid": true,
+      "displayName": "Calculate Lead Score",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "BLANK",
+        "actionName": "ai.ask",
+        "input": {
+          "input": "Company Size: {{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead4\"] }}, Budget: {{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead5\"] }}, Timeline: {{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead6\"] }}",
+          "prompt": "Calculate the lead score based on these criteria:\n\nCompany Size scoring:\n- 1-10 employees = 10 points\n- 11-50 employees = 20 points  \n- 51-200 employees = 30 points\n- 201-1000 employees = 40 points\n- 1000+ employees = 50 points\n\nBudget Range scoring:\n- < $5K = 10 points\n- $5K - $20K = 25 points\n- $20K - $50K = 40 points\n- $50K+ = 50 points\n\nTimeline scoring:\n- Immediate = 40 points\n- 1-3 months = 30 points\n- 3-6 months = 20 points\n- 6+ months = 10 points\n\nReturn ONLY the total numeric score as a plain integer (e.g., 95). No other text, labels, or characters."
+        }
+      }
+    },
+    {
+      "name": "c1d2e3f4-a5b6-7890-cdef-000000000003",
+      "valid": true,
+      "displayName": "Determine Status Category",
+      "type": "PIECE",
+      "settings": {
+        "pieceName": "@taskade/automade-internalpiece-openai",
+        "pieceVersion": "BLANK",
+        "actionName": "ai.ask",
+        "input": {
+          "input": "{{ a1b2c3d4-e5f6-7890-abcd-000000000001[\"result\"] }}",
+          "prompt": "Based on this lead score, return ONLY one word:\n- If score is 90 or higher: return 'hot'\n- If score is 60-89: return 'qualified'\n- If score is below 60: return 'nurture'\n\nReturn ONLY one of these three words (hot, qualified, or nurture) with no other text."
+        }
+      }
+    },
+    {
+      "name": "b1r2a3n4-c5h6-7890-abcd-111111111111",
+      "valid": true,
+      "displayName": "Set Status by Category",
+      "type": "BRANCH",
+      "settings": {},
+      "paths": [
+        {
+          "name": "b2r3a4n5-c6h7-8901-bcde-222222222222",
+          "valid": true,
+          "displayName": "Hot Lead (90+)",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_contains",
+                        "id": "b19775bc-54fb-4a0f-aeee-9fb7176c8e6e",
+                        "data": "{{ c1d2e3f4-a5b6-7890-cdef-000000000003[\"result\"] }}",
+                        "comparator": "hot"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": [
+            {
+              "name": "b3r4a5n6-c7h8-9012-cdef-333333333333",
+              "valid": false,
+              "displayName": "Set Hot Lead Status",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "BLANK",
+                "actionName": "updateCustomFields",
+                "input": {
+                  "fields": {
+                    "@lead7": {
+                      "data": {
+                        "value": "{{ a1b2c3d4-e5f6-7890-abcd-000000000001[\"result\"] }}"
+                      },
+                      "rank": "0",
+                      "fieldId": "@lead7"
+                    },
+                    "@lead8": {
+                      "data": {
+                        "value": "stat6"
+                      },
+                      "rank": "1",
+                      "fieldId": "@lead8"
+                    }
+                  },
+                  "nodeId": "{{ trigger[\"nodeId\"] }}",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "LG1CiZS2Wx1LUkar"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "b4r5a6n7-c8h9-0123-def0-444444444444",
+          "valid": true,
+          "displayName": "Qualified (60-89)",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_contains",
+                        "id": "104378d3-ec18-4697-878d-a55d4380c297",
+                        "data": "{{ c1d2e3f4-a5b6-7890-cdef-000000000003[\"result\"] }}",
+                        "comparator": "qualified"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": [
+            {
+              "name": "b5r6a7n8-c9h0-1234-ef01-555555555555",
+              "valid": false,
+              "displayName": "Set Qualified Status",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "BLANK",
+                "actionName": "updateCustomFields",
+                "input": {
+                  "fields": {
+                    "@lead7": {
+                      "data": {
+                        "value": "{{ a1b2c3d4-e5f6-7890-abcd-000000000001[\"result\"] }}"
+                      },
+                      "rank": "0",
+                      "fieldId": "@lead7"
+                    },
+                    "@lead8": {
+                      "data": {
+                        "value": "stat2"
+                      },
+                      "rank": "1",
+                      "fieldId": "@lead8"
+                    }
+                  },
+                  "nodeId": "{{ trigger[\"nodeId\"] }}",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "LG1CiZS2Wx1LUkar"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "b6r7a8n9-c0h1-2345-f012-666666666666",
+          "valid": true,
+          "displayName": "Nurture (<60)",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "FALLBACK"
+            }
+          },
+          "actions": [
+            {
+              "name": "b7r8a9n0-c1h2-3456-0123-777777777777",
+              "valid": false,
+              "displayName": "Set Nurture Status",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "BLANK",
+                "actionName": "updateCustomFields",
+                "input": {
+                  "fields": {
+                    "@lead7": {
+                      "data": {
+                        "value": "{{ a1b2c3d4-e5f6-7890-abcd-000000000001[\"result\"] }}"
+                      },
+                      "rank": "0",
+                      "fieldId": "@lead7"
+                    },
+                    "@lead8": {
+                      "data": {
+                        "value": "stat4"
+                      },
+                      "rank": "1",
+                      "fieldId": "@lead8"
+                    }
+                  },
+                  "nodeId": "{{ trigger[\"nodeId\"] }}",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "LG1CiZS2Wx1LUkar"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "LG1CiZS2Wx1LUkar": {
+      "id": "LG1CiZS2Wx1LUkar",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}

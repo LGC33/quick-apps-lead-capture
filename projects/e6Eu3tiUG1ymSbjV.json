@@ -1,0 +1,242 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "b2c3d4e5-f6a7-8901-bcde-f23456789012",
+        "text": {
+          "ops": [
+            {
+              "insert": "Qualification Rules & Scoring"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "c3d4e5f6-a7b8-9012-cdef-345678901234",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Lead Scoring System",
+                  "attributes": {
+                    "bold": true
+                  }
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "d4e5f6a7-b8c9-0123-def4-56789012345a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Company Size: 1-10 = 10 pts, 11-50 = 20 pts, 51-200 = 30 pts, 201-1000 = 40 pts, 1000+ = 50 pts",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e5f6a7b8-c9d0-1234-ef56-789012345abc",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Budget Range: < $5K = 10 pts, $5K-$20K = 25 pts, $20K-$50K = 40 pts, $50K+ = 50 pts",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f6a7b8c9-d0e1-2345-f678-9012345abcde",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Timeline: Immediate = 40 pts, 1-3 months = 30 pts, 3-6 months = 20 pts, 6+ months = 10 pts",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "a7b8c9d0-e1f2-3456-a789-012345bcdef6",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Qualification Thresholds",
+                  "attributes": {
+                    "bold": true
+                  }
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "b8c9d0e1-f2a3-4567-b890-12345cdef678",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Hot Lead: Score >= 90",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c9d0e1f2-a3b4-5678-c901-2345def67890",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Qualified Lead: Score >= 60",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "d0e1f2a3-b4c5-6789-d012-345ef678901a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Nurture Lead: Score < 60",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "💯"
+    }
+  }
+}

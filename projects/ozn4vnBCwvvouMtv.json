@@ -1,0 +1,368 @@
+{
+  "root": {
+    "type": "root",
+    "children": [
+      {
+        "type": "text",
+        "id": "e1f2a3b4-c5d6-7890-e123-456f78901abc",
+        "text": {
+          "ops": [
+            {
+              "insert": "Nurture Sequences"
+            },
+            {
+              "insert": "\n",
+              "attributes": {
+                "paragraph": true
+              }
+            }
+          ]
+        },
+        "format": null,
+        "collapsed": false,
+        "completed": false,
+        "children": [
+          {
+            "type": "text",
+            "id": "f2a3b4c5-d6e7-8901-f234-567890abcdef",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Hot Lead Sequence",
+                  "attributes": {
+                    "bold": true
+                  }
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "d6238233-991a-4166-b309-4838c840a38e",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "🔥 URGENT: Call meh within 24 hours"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f7a0acb6-9344-4bf7-93ca-9dcd7ca3b58a",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "🔥 URGENT: Call meh within 24 hours"
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "checkbox",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "a3b4c5d6-e7f8-9012-a345-678901bcdef2",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Day 0: Immediate sales call scheduled + personalized email",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "b4c5d6e7-f8a9-0123-b456-789012cdef34",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Day 1: Send case study + product demo link",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "c5d6e7f8-a9b0-1234-c567-890123def456",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Qualified Lead Sequence",
+                  "attributes": {
+                    "bold": true
+                  }
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "d6e7f8a9-b0c1-2345-d678-901234ef5678",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Day 0: Welcome email + resources",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "e7f8a9b0-c1d2-3456-e789-012345f67890",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Day 3: Educational content + customer testimonials",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "f8a9b0c1-d2e3-4567-f890-123456789abc",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Day 7: Schedule consultation call",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "id": "a9b0c1d2-e3f4-5678-a901-234567890bcd",
+            "text": {
+              "ops": [
+                {
+                  "insert": "Nurture Lead Sequence",
+                  "attributes": {
+                    "bold": true
+                  }
+                },
+                {
+                  "insert": "\n",
+                  "attributes": {
+                    "paragraph": true
+                  }
+                }
+              ]
+            },
+            "format": {
+              "node": "h1",
+              "children": null
+            },
+            "collapsed": false,
+            "completed": false,
+            "children": [
+              {
+                "type": "text",
+                "id": "b0c1d2e3-f4a5-6789-b012-345678901cde",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Day 0: Thank you email + blog content",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "c1d2e3f4-a5b6-7890-c123-456789012def",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Day 7: Weekly newsletter subscription",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              },
+              {
+                "type": "text",
+                "id": "d2e3f4a5-b6c7-8901-d234-567890123ef0",
+                "text": {
+                  "ops": [
+                    {
+                      "insert": "Day 30: Re-engagement campaign",
+                      "attributes": {}
+                    },
+                    {
+                      "insert": "\n",
+                      "attributes": {
+                        "paragraph": true
+                      }
+                    }
+                  ]
+                },
+                "format": {
+                  "node": "text",
+                  "children": null
+                },
+                "collapsed": false,
+                "completed": false,
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "preferences": {
+    "defaultView": "list",
+    "avatar": {
+      "type": "emoji",
+      "value": "📗"
+    }
+  }
+}

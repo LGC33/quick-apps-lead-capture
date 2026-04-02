@@ -1,0 +1,302 @@
+{
+  "version": "2",
+  "flowTitle": "Smart Lead Follow-Up (Master)",
+  "trigger": {
+    "valid": false,
+    "displayName": "When Status Changes",
+    "type": "PIECE_TRIGGER",
+    "settings": {
+      "pieceName": "@taskade/automade-internalpiece-taskade",
+      "pieceVersion": "BLANK",
+      "triggerName": "task.custom_attribute_updated",
+      "input": {
+        "fieldId": "@lead8",
+        "projectId": {
+          "type": "flow-template-variable-input-type",
+          "id": "LG1CiZS2Wx1LUkar"
+        }
+      }
+    }
+  },
+  "actions": [
+    {
+      "name": "m1a2b3c4-d5e6-7890-abcd-000000000001",
+      "valid": true,
+      "displayName": "Route by Status",
+      "type": "BRANCH",
+      "settings": {},
+      "paths": [
+        {
+          "name": "m2a3b4c5-d6e7-8901-bcde-000000000002",
+          "valid": true,
+          "displayName": "🔥 Hot Lead Path",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_matches",
+                        "id": "3cfcf985-185e-4019-8d32-e2639d82d9f9",
+                        "data": "{{ trigger['nmp9XyEykHzZr1Ft/fields/@lead8'] }}",
+                        "comparator": "Hot Lead"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": [
+            {
+              "name": "m3a4b5c6-d7e8-9012-cdef-000000000003",
+              "valid": true,
+              "displayName": "Generate Urgent Email",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-openai",
+                "pieceVersion": "BLANK",
+                "actionName": "ai.generate",
+                "input": {
+                  "input": "Lead: {{ trigger[\"nodeText\"] }}\nCompany: {{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead1\"] }}\nEmail: {{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead2\"] }}\nSize: {{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead4\"] }}\nBudget: {{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead5\"] }}\nTimeline: {{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead6\"] }}",
+                  "prompt": "Write a high-priority, personalized sales email for this HOT lead. Be enthusiastic and suggest immediate action. Include:\n- Acknowledgment of their specific needs\n- Value proposition for their company size and budget\n- Urgency around their immediate timeline\n- CTA for scheduling demo within 24 hours\n\nKeep under 150 words, professional but excited tone."
+                }
+              }
+            },
+            {
+              "name": "m4a5b6c7-d8e9-0123-def0-000000000004",
+              "valid": false,
+              "displayName": "Create Priority Task",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "BLANK",
+                "actionName": "task.create",
+                "input": {
+                  "content": "🔥 URGENT: Call {{ trigger[\"nodeText\"] }} within 24 hours with {{ trigger['nmp9XyEykHzZr1Ft/fields/@lead1'] }}",
+                  "position": "afterbegin",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "ozn4vnBCwvvouMtv"
+                  }
+                }
+              }
+            },
+            {
+              "name": "4cca149b-24a9-468f-82c8-2cdb4accfa7f",
+              "valid": false,
+              "displayName": "Send Email",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-piece-gmail",
+                "pieceVersion": "BLANK",
+                "actionName": "sendEmail",
+                "input": {
+                  "to": "{{ trigger['nmp9XyEykHzZr1Ft/fields/@lead2'] }}",
+                  "subject": "Introduction with {{ trigger['nmp9XyEykHzZr1Ft/fields/@lead1'] }}",
+                  "bodyText": "{{ m3a4b5c6-d7e8-9012-cdef-000000000003['result'] }}"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "z1a2b3c4-d5e6-7890-abcd-555555555555",
+          "valid": true,
+          "displayName": "✅ Qualified Path",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_matches",
+                        "id": "908a9179-9730-4c20-b57d-cc0d4981b246",
+                        "data": "{{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead8\"] }}",
+                        "comparator": "Qualified"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": [
+            {
+              "name": "ce25dca9-4374-43a2-917c-4cfbde34312d",
+              "valid": true,
+              "displayName": "Generate welcome email",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-openai",
+                "pieceVersion": "BLANK",
+                "actionName": "ai.generate",
+                "input": {
+                  "input": "Lead: {{ trigger[\"nodeText\"] }}\nCompany: {{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead1\"] }}\nEmail: {{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead2\"] }}\nSize: {{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead4\"] }}\nBudget: {{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead5\"] }}\nTimeline: {{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead6\"] }}",
+                  "prompt": "Write a welcome email for this lead. Be enthusiastic and suggest immediate action. Include:\n- Acknowledgment of their specific needs\n- Value proposition for their company size and budget\n\nKeep under 150 words, professional but excited tone."
+                }
+              }
+            },
+            {
+              "name": "b33b3a26-5fd9-44fd-960f-0c6f6c54f983",
+              "valid": false,
+              "displayName": "Create Nuture Task",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "BLANK",
+                "actionName": "task.create",
+                "input": {
+                  "content": "Send Educational content + customer testimonials for {{ trigger['nmp9XyEykHzZr1Ft/fields/@lead1'] }} in 3 days ",
+                  "dueDate": "",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "ozn4vnBCwvvouMtv"
+                  }
+                }
+              }
+            },
+            {
+              "name": "b87c5e10-dbf2-4614-bed9-b04be74d747b",
+              "valid": false,
+              "displayName": "Add Task",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "BLANK",
+                "actionName": "task.create",
+                "input": {
+                  "content": "Scheulde consultation call for {{ trigger['nmp9XyEykHzZr1Ft/fields/@lead1'] }}in 7 days ",
+                  "dueDate": "",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "ozn4vnBCwvvouMtv"
+                  }
+                }
+              }
+            },
+            {
+              "name": "c2008ef4-a448-4699-b50b-10885939323d",
+              "valid": false,
+              "displayName": "Send Email",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-piece-gmail",
+                "pieceVersion": "BLANK",
+                "actionName": "sendEmail",
+                "input": {
+                  "to": "{{ trigger['nmp9XyEykHzZr1Ft/fields/@lead2'] }}",
+                  "bcc": "",
+                  "subject": "Introduction with {{ trigger['nmp9XyEykHzZr1Ft/fields/@lead1'] }}",
+                  "bodyText": "{{ ce25dca9-4374-43a2-917c-4cfbde34312d['result'] }}"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "y1a2b3c4-d5e6-7890-abcd-999999999999",
+          "valid": true,
+          "displayName": "🌱 Nurture Path",
+          "type": "BRANCH_PATH",
+          "settings": {
+            "ruleset": {
+              "type": "CUSTOM",
+              "input": {
+                "type": "or",
+                "value": [
+                  {
+                    "type": "and",
+                    "value": [
+                      {
+                        "condition": "text_matches",
+                        "id": "17ecae4f-6d50-4c2a-9e7e-fb406b031ba1",
+                        "data": "{{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead8\"] }}",
+                        "comparator": "Nurturing"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "actions": [
+            {
+              "name": "9512ab1f-8652-4623-848b-7f8451728116",
+              "valid": true,
+              "displayName": "Generate thank you email",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-openai",
+                "pieceVersion": "BLANK",
+                "actionName": "ai.generate",
+                "input": {
+                  "input": "Lead: {{ trigger[\"nodeText\"] }}\nCompany: {{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead1\"] }}\nEmail: {{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead2\"] }}\nSize: {{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead4\"] }}\nBudget: {{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead5\"] }}\nTimeline: {{ trigger[\"nmp9XyEykHzZr1Ft/fields/@lead6\"] }}",
+                  "prompt": "Write a thank you email for this lead. \n\nKeep under 150 words, professional but excited tone."
+                }
+              }
+            },
+            {
+              "name": "a1c2e689-4582-44ba-a1c6-ad19a28ea1dc",
+              "valid": false,
+              "displayName": "Add Task",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-internalpiece-taskade",
+                "pieceVersion": "BLANK",
+                "actionName": "task.create",
+                "input": {
+                  "content": "Subscribe {{ trigger['nmp9XyEykHzZr1Ft/fields/@lead2'] }} to weekly newsletter ",
+                  "projectId": {
+                    "type": "flow-template-variable-input-type",
+                    "id": "ozn4vnBCwvvouMtv"
+                  }
+                }
+              }
+            },
+            {
+              "name": "906c2f3a-d91c-4f58-8158-18e9529287fa",
+              "valid": false,
+              "displayName": "Send Email",
+              "type": "PIECE",
+              "settings": {
+                "pieceName": "@taskade/automade-piece-gmail",
+                "pieceVersion": "BLANK",
+                "actionName": "sendEmail",
+                "input": {
+                  "to": "{{ trigger['nmp9XyEykHzZr1Ft/fields/@lead2'] }}",
+                  "subject": "Thank you {{ trigger['nmp9XyEykHzZr1Ft/fields/@lead1'] }}",
+                  "bodyText": "{{ 9512ab1f-8652-4623-848b-7f8451728116['result'] }}"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "LG1CiZS2Wx1LUkar": {
+      "id": "LG1CiZS2Wx1LUkar",
+      "rank": "V",
+      "type": "string",
+      "format": "taskade-project-id"
+    },
+    "ozn4vnBCwvvouMtv": {
+      "id": "ozn4vnBCwvvouMtv",
+      "rank": "k",
+      "type": "string",
+      "format": "taskade-project-id"
+    }
+  }
+}
